@@ -37,12 +37,49 @@ function HeroSection() {
                                     algumas informações sobre você. Nunca enviaremos spam.
                                 </p>
                             </div>
-                            <form className="formulario">
-                                <input id="name" placeholder="Nome"></input>
-                                <input id="email" placeholder="Endereço de email"></input>
-                                <textarea id="message" placeholder="Mensagem"></textarea>
-                                <button>Enviar mensagem</button>
+                            <form
+                                className="formulario"
+                                action="https://gmail.us1.list-manage.com/subscribe/post?u=90df41e2416746be8c3291a20&amp;id=bb9ffb6c05&amp;f_id=004004e1f0"
+                                method="post"
+                                target="_self"
+                                noValidate
+                            >
+                                <input
+                                    id="name"
+                                    name="FNAME"
+                                    type="text"
+                                    placeholder="Nome"
+                                />
+
+                                <input
+                                    id="lastname"
+                                    name="LNAME"
+                                    type="text"
+                                    placeholder="Sobrenome"
+                                />
+
+                                <input
+                                    id="email"
+                                    name="EMAIL"
+                                    type="email"
+                                    placeholder="Endereço de email"
+                                    required
+                                />
+
+                                {/* Campo invisível necessário pelo Mailchimp (protege contra bots) */}
+                                <div style={{ position: 'absolute', left: '-5000px' }} aria-hidden="true">
+                                    <input
+                                        type="text"
+                                        name="b_90df41e2416746be8c3291a20_bb9ffb6c05"
+                                        tabIndex="-1"
+                                        value=""
+                                        readOnly
+                                    />
+                                </div>
+
+                                <button type="submit">Enviar mensagem</button>
                             </form>
+
                             <div className="termos">Ao se cadastrar, você aceita nossos <span className="purple">Termos</span> e <span className="purple">Política de Privacidade.</span></div>
 
                         </div>
@@ -73,3 +110,5 @@ function HeroSection() {
 }
 
 export default HeroSection;
+
+
